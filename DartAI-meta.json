@@ -13,5 +13,5 @@
 		"model": "https://github.com/DartIFine/DartAI.git",
 		"availableNowForDownload": false,
 	},
-	"GUIApp": false, // гуи или нет
+	"GUIApp": false,
 }
