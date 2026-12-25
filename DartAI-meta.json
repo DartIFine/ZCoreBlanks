@@ -1,0 +1,17 @@
+{
+	"meta": {
+		"avail": {
+			"version": "1.0.0",
+			"weightsSize": "500",
+			"modelAIname": "DartAI 0.5K Minder",
+		}
+	},
+	"modelAI": {
+		"name": "DartAI",
+		"weights": 0.0005,
+		"architecture": "DartAI (private structure)",
+		"model": "https://github.com/DartIFine/DartAI.git",
+		"availableNowForDownload": false
+	},
+	"GUIApp": false
+}
